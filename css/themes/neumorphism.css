@@ -1,0 +1,25 @@
+:root,
+[data-theme="neumorphism"] {
+  --bg-app: #e8ebf0;
+  --bg-panel: #e8ebf0;
+  --bg-subtle: #dfe3e9;
+  --surface: #e8ebf0;
+  --surface-hover: #e1e5eb;
+  --input-bg: #e8ebf0;
+  --text-primary: #273244;
+  --text-secondary: #657186;
+  --text-muted: #8791a2;
+  --border-color: transparent;
+  --border-width: 0px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 26px;
+  --shadow-xs: 3px 3px 6px #c6cbd3, -3px -3px 6px #ffffff;
+  --shadow-sm: 5px 5px 10px #c6cbd3, -5px -5px 10px #ffffff;
+  --shadow-md: 9px 9px 18px #c6cbd3, -9px -9px 18px #ffffff;
+  --shadow-lg: 12px 12px 24px #c6cbd3, -12px -12px 24px #ffffff;
+  --input-shadow: inset 3px 3px 6px #c6cbd3, inset -3px -3px 6px #ffffff;
+  --button-shadow: 5px 5px 10px #c6cbd3, -5px -5px 10px #ffffff;
+  --hero-bg: linear-gradient(135deg, #e8ebf0, #dfe4ed);
+}

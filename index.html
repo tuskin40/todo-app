@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f6f3"><title>Todo — Interlard.io</title><script src="js/theme-init.js"></script><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="css/theme-system.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Interlard.io home"><span class="brand-mark">✓</span><span>Interlard.io</span></a>
+      <div class="top-actions"><span id="file-state" class="file-state"><i></i> No data file connected</span><button id="open-file" class="button quiet" type="button">Open JSON</button><button id="new-file" class="button quiet" type="button">Create JSON</button><button id="settings-toggle" class="icon-button" type="button" aria-label="Open settings" title="Settings">⚙</button></div>
+    </header>
+    <section class="overview-row"><div class="intro"><div><p class="eyebrow">YOUR TASKS · <span id="today-sub"></span></p><h1>Todo <em>list.</em></h1></div><div class="today-box"><span>TODAY</span><strong id="today-label"></strong></div></div>
+    <section class="stats" aria-label="Task counts">
+      <button class="stat-card" data-view="all" type="button"><span class="stat-top"><span>All tasks</span><b>↗</b></span><strong id="all-count">0</strong><small>Everything in your list</small></button>
+      <button class="stat-card active" data-view="open" type="button"><span class="stat-top"><span>Open tasks</span><b>↗</b></span><strong id="open-count">0</strong><small>Still in progress</small></button>
+      <button class="stat-card" data-view="done" type="button"><span class="stat-top"><span>Done tasks</span><b>↗</b></span><strong id="done-count">0</strong><small>Things you’ve finished</small></button>
+    </section></section>
+    <section class="workspace">
+      <div class="section-heading"><div><p class="eyebrow" id="list-eyebrow">YOUR LIST</p><h2 id="list-title">Open tasks <span id="visible-count">0</span></h2></div><button id="add-task" class="button primary" type="button"><span>＋</span> New task</button></div>
+      <div class="tools"><label class="search"><span>⌕</span><input id="search" type="search" placeholder="Search across your tasks…" aria-label="Search all task fields"><kbd>⌘ K</kbd></label><label class="sort-label"><span>Sort</span><select id="sort"><option value="newest">Newest start date</option><option value="oldest">Oldest start date</option><option value="source">Source A–Z</option><option value="description">Description A–Z</option></select></label></div>
+      <div class="table-wrap"><table class="task-table"><thead><tr><th class="check-col">Done</th><th class="date-col">Start date</th><th class="days-col">Days</th><th>Source</th><th>Description</th><th>Status update</th><th class="date-col">Done date</th><th class="actions-col" aria-label="Task actions"></th></tr></thead><tbody id="task-list" aria-live="polite"></tbody></table></div>
+      <div id="empty" class="empty-state"><span class="empty-icon">✳</span><h3 id="empty-title">A fresh start.</h3><p id="empty-copy">Add a task and give it a place in your day.</p><button id="empty-add" class="button primary" type="button">＋ Add your first task</button></div>
+      <p class="privacy-note"><span>◈</span> Your tasks stay in your JSON file on this device.</p>
+    </section>
+    <footer><span>Interlard.io <span class="dot">·</span> YOUR TIME, WELL SPENT</span><button id="download-file" class="text-button" type="button">Download a copy ↗</button></footer>
+  </main>
+  <dialog id="task-dialog"><form id="task-form" method="dialog"><div class="dialog-head"><div><p class="eyebrow">A small step forward</p><h2 id="dialog-title">New task</h2></div><button class="icon-button" type="button" data-close aria-label="Close">×</button></div><input type="hidden" id="task-id"><label>Source <input id="source" type="text" placeholder="Where did this come from?" maxlength="160"></label><label>Description <textarea id="description" rows="3" placeholder="What needs to be done?" required></textarea></label><div class="field-row"><label>Start date <input id="start-date" type="date" required></label><label>Done date <input id="done-date" type="date"></label></div><div class="history-head"><label>Status history</label><button id="add-history" type="button" class="text-button">＋ Add update</button></div><div id="history-fields"></div><div class="dialog-actions"><span></span><button type="button" class="button quiet" data-close>Cancel</button><button id="save-task" type="submit" class="button primary">Save task</button></div></form></dialog>
+  <dialog id="settings-dialog"><form id="settings-form" method="dialog"><div class="dialog-head"><div><p class="eyebrow">Make it yours</p><h2>Settings</h2></div><button class="icon-button" type="button" data-close aria-label="Close">×</button></div><label>Theme<select id="theme"><option value="neumorphism">Neumorphism</option><option value="neobrutalism">Neobrutalism</option><option value="flat">Flat Design</option><option value="material">Material Design</option></select></label><label>Color mode<select id="mode"><option value="light">Light</option><option value="dark">Dark</option></select></label><label>Border shape<select id="border-shape"><option value="round">Round</option><option value="square">Square</option></select></label><label class="rotate-setting"><input id="auto-rotate" type="checkbox"> Choose a different theme each time the app opens</label><label>Default sort<select id="setting-sort"><option value="newest">Newest start date</option><option value="oldest">Oldest start date</option><option value="source">Source A–Z</option><option value="description">Description A–Z</option></select></label><p class="setting-note">Your theme and sort preferences are saved in this browser.</p><div class="dialog-actions"><span></span><button type="button" class="button quiet" data-close>Cancel</button><button type="submit" class="button primary">Save settings</button></div></form></dialog>
+  <input type="file" id="json-input" accept="application/json,.json" hidden>
+  <div id="toast" role="status" class="toast"></div>
+  <script src="app.js"></script>
+</body></html>

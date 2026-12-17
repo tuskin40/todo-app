@@ -1,0 +1,76 @@
+/* Dark mode overrides are shared across all four visual themes. */
+[data-mode="dark"] {
+  --bg-app: #151923;
+  --bg-panel: #1b2230;
+  --bg-subtle: #252e3e;
+  --surface: #202938;
+  --surface-hover: #293448;
+  --input-bg: #171e2a;
+  --text-primary: #edf1f8;
+  --text-secondary: #aab5c7;
+  --text-muted: #7f8ba0;
+  --border-color: #354154;
+  --hero-bg: linear-gradient(120deg, #202a3c, #24243a);
+  --shadow-xs: 0 1px 3px #0004;
+  --shadow-sm: 0 3px 9px #0004;
+  --shadow-md: 0 7px 18px #0005;
+  --shadow-lg: 0 12px 28px #0006;
+  --input-shadow: inset 0 1px 2px #0003;
+}
+[data-theme="neumorphism"][data-mode="dark"] {
+  --bg-app: #202633;
+  --bg-panel: #202633;
+  --bg-subtle: #252d3b;
+  --surface: #202633;
+  --surface-hover: #252d3b;
+  --input-bg: #202633;
+  --text-primary: #e4eaf4;
+  --text-secondary: #a5afbf;
+  --text-muted: #7e899a;
+  --border-color: transparent;
+  --shadow-xs: 3px 3px 6px #151a24, -3px -3px 6px #2b3444;
+  --shadow-sm: 5px 5px 10px #151a24, -5px -5px 10px #2b3444;
+  --shadow-md: 9px 9px 18px #151a24, -9px -9px 18px #2b3444;
+  --shadow-lg: 12px 12px 24px #151a24, -12px -12px 24px #2b3444;
+  --input-shadow: inset 3px 3px 6px #151a24, inset -3px -3px 6px #2b3444;
+}
+[data-theme="neobrutalism"][data-mode="dark"] {
+  --bg-app: #242424;
+  --bg-panel: #242424;
+  --bg-subtle: #303030;
+  --surface: #303030;
+  --surface-hover: #3a3a3a;
+  --input-bg: #303030;
+  --text-primary: #ffffff;
+  --text-secondary: #d0d0d0;
+  --text-muted: #a0a0a0;
+  --border-color: #090909;
+  --hero-bg: #5b4bd8;
+}
+[data-theme="flat"][data-mode="dark"],
+[data-theme="material"][data-mode="dark"] {
+  --bg-app: #151923;
+  --bg-panel: #1b2230;
+  --bg-subtle: #252e3e;
+  --surface: #202938;
+  --surface-hover: #293448;
+  --input-bg: #171e2a;
+  --text-primary: #edf1f8;
+  --text-secondary: #aab5c7;
+  --text-muted: #7f8ba0;
+  --border-color: #354154;
+  --hero-bg: linear-gradient(120deg, #202a3c, #24243a);
+}
+
+[data-mode="dark"] {
+  --color-primary-soft: #263b61;
+  --color-orange-soft: #49321f;
+  --color-orange-ink: #ffc17f;
+  --color-purple-soft: #382d56;
+  --color-lime-soft: #35451f;
+  --color-lime-ink: #c2e77e;
+  --color-success: #6ed5a1;
+  --color-success-soft: #1d4033;
+  --color-danger: #ff9292;
+  --color-danger-soft: #492b32;
+}

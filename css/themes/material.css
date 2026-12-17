@@ -1,0 +1,30 @@
+[data-theme="material"] {
+  --bg-app: #f5f6fa;
+  --bg-panel: #ffffff;
+  --bg-subtle: #edf0f7;
+  --surface: #ffffff;
+  --surface-hover: #f0f2f8;
+  --input-bg: #fafbff;
+  --text-primary: #202433;
+  --text-secondary: #626a7b;
+  --text-muted: #858c9b;
+  --border-color: #dfe3eb;
+  --border-width: 1px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --shadow-xs: 0 1px 2px #20243312;
+  --shadow-sm: 0 2px 5px #20243318;
+  --shadow-md: 0 5px 14px #20243320;
+  --shadow-lg: 0 12px 26px #20243325;
+  --input-shadow: 0 1px 2px #2024330a;
+  --button-shadow: 0 2px 4px #20243322;
+  --hero-bg: linear-gradient(120deg, #ffffff, #eef1ff);
+}
+[data-theme="material"] .btn-primary {
+  border-radius: 999px;
+}
+[data-theme="material"] .icon-tile {
+  border-radius: 50%;
+}

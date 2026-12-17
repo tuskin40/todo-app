@@ -1,0 +1,34 @@
+[data-theme="neobrutalism"] {
+  --bg-app: #fff9e8;
+  --bg-panel: #fff9e8;
+  --bg-subtle: #f3e9d2;
+  --surface: #ffffff;
+  --surface-hover: #fff0b8;
+  --input-bg: #ffffff;
+  --text-primary: #171717;
+  --text-secondary: #454545;
+  --text-muted: #77736b;
+  --border-color: #171717;
+  --border-width: 2px;
+  --radius-sm: 2px;
+  --radius-md: 3px;
+  --radius-lg: 4px;
+  --radius-xl: 5px;
+  --shadow-xs: 2px 2px 0 #171717;
+  --shadow-sm: 3px 3px 0 #171717;
+  --shadow-md: 5px 5px 0 #171717;
+  --shadow-lg: 7px 7px 0 #171717;
+  --input-shadow: none;
+  --button-shadow: 3px 3px 0 #171717;
+  --hero-bg: #ffe36e;
+  --primary-button-text: #171717;
+}
+[data-theme="neobrutalism"] .btn-primary {
+  border-color: #171717;
+}
+[data-theme="neobrutalism"] .card {
+  border-width: 2px;
+}
+[data-theme="neobrutalism"] .nav-link.is-active {
+  box-shadow: inset 4px 0 #171717;
+}

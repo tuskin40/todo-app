@@ -1,0 +1,24 @@
+[data-theme="flat"] {
+  --bg-app: #f4f6fa;
+  --bg-panel: #ffffff;
+  --bg-subtle: #eef1f6;
+  --surface: #ffffff;
+  --surface-hover: #f1f4f9;
+  --input-bg: #ffffff;
+  --text-primary: #172033;
+  --text-secondary: #647086;
+  --text-muted: #8993a5;
+  --border-color: #e1e6ef;
+  --border-width: 1px;
+  --radius-sm: 7px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --shadow-xs: none;
+  --shadow-sm: 0 1px 2px #14213d0a;
+  --shadow-md: 0 4px 14px #14213d0d;
+  --shadow-lg: 0 12px 28px #14213d16;
+  --input-shadow: none;
+  --button-shadow: none;
+  --hero-bg: linear-gradient(115deg, #ffffff, #edf3ff);
+}
