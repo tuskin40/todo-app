@@ -1130,3 +1130,8 @@ body {
 }
 
 .task-row.is-done .checkmark{background:var(--color-success,var(--accent));border-color:var(--color-success,var(--accent));color:#fff}
+<<<<<<< HEAD
+=======
+
+.status-count{color:var(--muted);font-size:10px;white-space:nowrap}
+>>>>>>> cd658e8 (V0.8.2)

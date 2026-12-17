@@ -237,6 +237,13 @@
         const status = document.createElement("span");
         status.className = "status-chip";
         status.textContent = latest.status;
+<<<<<<< HEAD
+=======
+        const count = document.createElement('small');
+        count.className = 'status-count';
+        count.textContent = task.history.length + ' updates';
+        count.setAttribute('aria-label', task.history.length + ' status updates');
+>>>>>>> cd658e8 (V0.8.2)
         const tooltip = document.createElement("div");
         tooltip.className = "history-tooltip";
         tooltip.setAttribute("role", "tooltip");
@@ -265,7 +272,11 @@
         const hideTip = () => tooltip.classList.remove("visible");
         wrap.addEventListener("mouseenter", showTip);
         wrap.addEventListener("mouseleave", hideTip);
+<<<<<<< HEAD
         wrap.append(status, date, tooltip);
+=======
+        wrap.append(status, date, count, tooltip);
+>>>>>>> cd658e8 (V0.8.2)
         statusCell.append(wrap);
       }
       const doneCell = document.createElement("td");
